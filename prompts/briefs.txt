@@ -1,0 +1,8 @@
+Choose a reference
+Open [gallery] and inspect two designs for [topic]. My reader needs to [task]. Tell me what each layout makes easy to understand. Pick one and explain what you’d leave out.
+
+Test the layout
+Use the same copy to sketch a timeline and a side-by-side comparison. Tell me which one makes [decision] easier. Keep the facts and the palette fixed.
+
+Save the revision
+I approved [element] for [project]. I rejected [element]. Show me the proposed gallery entry with the preview, source links, reusable prompt and status. Flag anything you couldn’t verify.

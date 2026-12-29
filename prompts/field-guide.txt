@@ -1,0 +1,27 @@
+Choose a reference
+Open [gallery] and inspect two designs for [topic]. My reader needs to [task]. Tell me what each layout makes easy to understand. Pick one and explain what you’d leave out.
+
+Test the layout
+Use the same copy to sketch a timeline and a side-by-side comparison. Tell me which one makes [decision] easier. Keep the facts and the palette fixed.
+
+Save the revision
+I approved [element] for [project]. I rejected [element]. Show me the proposed gallery entry with the preview, source links, reusable prompt and status. Flag anything you couldn’t verify.
+
+ANTI-AI SLOP REVIEW • NEW PROMPT
+
+Open the original artwork. Explain what layout decision you borrowed and why it fits the reader. Remove any claim or number copied from the reference that my sources do not support. Replace generic filler with a sourced example or cut it. Render at phone size. Identify the weakest page, lock approved elements, revise only the problem area and compare both versions side by side.
+
+AMALFI COAST V2 • ORIGINAL NOTION INSTRUCTIONS
+
+
+Type · Cormorant Garamond Medium for titles and section headings. Reserve Medium Italic for emphasis and numerals. Use DM Sans Regular for body copy and SemiBold for tracked uppercase labels.
+
+Palette · Ivory #FFFBF2 · navy #101E40 · cobalt #103FAC · marine blue #164194 · fine rules #8296B5. Keep lemon yellow and bougainvillea pink in the artwork.
+
+Layout · Use a 1080 × 1350 canvas with 62 px side margins. Run a 52 px strip of blue and yellow painted ceramic tiles across the top. Set the studio and edition in the masthead, with the section and page count in the footer. Use 82 px for standard headlines, 48 px for subheads and 31–34 px for body text.
+
+Illustration brief · Paint a wide Italian travel panorama in gouache on ivory paper. Use cobalt water, warm cliffside homes, detailed brushwork and crisp Mediterranean sunlight. Leave all lettering out of the painting. Set the type separately.
+
+Sequence · Open in Positano. Move through sailboats, Ravello gardens, a fishing harbor and a coastal road. Close at sunset. Leave the scorecard and checklist free of scenery. Use fine rules, italic numerals and outline checkboxes in place of shaded icons.
+
+

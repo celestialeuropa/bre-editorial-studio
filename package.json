@@ -1,0 +1,10 @@
+{
+  "name": "bre-editorial-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node render.cjs && node extra.cjs && node resources.cjs && node credits.cjs",
+    "test": "node verify.cjs"
+  },
+  "dependencies": {"@napi-rs/canvas": "0.1.100"}
+}
