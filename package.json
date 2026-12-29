@@ -1,10 +1,17 @@
 {
   "name": "bre-editorial-studio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "scripts": {
-    "build": "node render.cjs && node extra.cjs && node resources.cjs && node credits.cjs",
-    "test": "node verify.cjs"
+  "description": "Public editorial design case study: nine rendered pages, three agent skills, and reusable prompts.",
+  "engines": {
+    "node": ">=20"
   },
-  "dependencies": {"@napi-rs/canvas": "0.1.100"}
+  "scripts": {
+    "build": "DISABLE_SYSTEM_FONTS_LOAD=1 node src/build.cjs",
+    "test": "DISABLE_SYSTEM_FONTS_LOAD=1 node verify.cjs && DISABLE_SYSTEM_FONTS_LOAD=1 node --test test/*.cjs",
+    "contact-sheet": "DISABLE_SYSTEM_FONTS_LOAD=1 node src/contact-sheet.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
 }
