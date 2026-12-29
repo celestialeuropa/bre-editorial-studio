@@ -1,16 +1,16 @@
 HEIDELBERG  /  RECONSTRUCTED PRODUCTION PROMPT
 
 BRIEF
-Create six 1600 × 2000 PNGs for X about how I use my Notion Design Hub with AI agents. Write in first person. Assume readers already know how to connect Notion. Exclude all private content and navigation.
+Create nine 1600 × 2000 PNGs about how I use my Notion Design Hub with AI agents. Write in first person. Assume readers already know how to connect Notion. Exclude all private content and navigation.
 
 REFERENCES
 Open Social Media designs, the Production Playbook and Art Direction & Visual QA. Inspect the artwork. Use my saved specs exactly. Label new prompts and never invent evidence or approval.
 
 ART DIRECTION
-Use midnight #171F2B, ivory #F1E9DD and champagne #D8B985. Set headlines in Cormorant Garamond with selective italics, body in DM Sans and labels in DM Mono. Use 88 px side margins and fine rules.
+Use midnight #171F2B, ivory #F1E9DD and champagne #D8B985. Set headlines in Cormorant Garamond. Keep the gold italic accent on the cover. Set body in DM Sans and labels in DM Mono. Use 96 px side margins on the export canvas and fine rules.
 
 SEQUENCE
-Open with three arches from Lisbon, Granada and Rhine. Then show my three skills, three prompts to try, an anti-slop comparison of Lisbon and Rhine, exact Amalfi Coast v2 specs and my five visual checks.
+Open with three arches from Lisbon, Granada and Rhine. Then show skill routing, three prompts to try, an annotated Lisbon and Rhine comparison, exact Amalfi Coast v2 specs on an ivory page, a phone-size review, the reconstructed prompt, the toolkit and artwork credits.
 
 FINAL PASS
 Explain how to save files, add the preview and prompt to the gallery and link one index record. Render at phone size. Fix clipping and preserve approved details. Export the prompts as plain text too.

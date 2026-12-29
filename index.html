@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bre Editorial Studio · Heidelberg field guide</title>
+  <meta name="description" content="A public editorial case study: nine designed pages, three agent skills, and reusable prompts for briefing an AI with visual references.">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <p class="kicker">Bre Editorial Studio</p>
+    <h1>How I teach agents to design with references</h1>
+    <p>This is a public editorial case study. It shows how I choose a visual reference, tell an agent what to borrow, and review the result. It is for designers and people who direct agents.</p>
+    <nav aria-label="Primary">
+      <a href="#gallery">Nine pages</a>
+      <a href="#prompts">Prompts</a>
+      <a href="#skills">Skills</a>
+      <a href="Heidelberg-Links.html">Toolkit</a>
+      <a href="README.md">README</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">The nine-page edition</h2>
+      <p>Each page is a 1600 × 2000 PNG. Open a page to read it at full size.</p>
+      <div class="gallery">
+      <figure>
+        <a href="edition/Studio-01.png">
+          <img src="edition/Studio-01.png" width="800" height="1000" alt="Cover: How I teach my agents to design with references, with Lisbon, Granada and Rhine arched illustrations.">
+        </a>
+        <figcaption><span>01</span> Cover</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-02.png">
+          <img src="edition/Studio-02.png" width="800" height="1000" alt="Three-column routing board for Design Discovery Lab, Invent Aesthetics and Bre Editorial Studio.">
+        </a>
+        <figcaption><span>02</span> Skills</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-03.png">
+          <img src="edition/Studio-03.png" width="800" height="1000" alt="Three fill-in prompts: choose a reference, test the layout, and save the revision.">
+        </a>
+        <figcaption><span>03</span> Prompts</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-04.png">
+          <img src="edition/Studio-04.png" width="800" height="1000" alt="Annotated comparison of Lisbon Sunshine as a grid and Rhine Express as a timeline.">
+        </a>
+        <figcaption><span>04</span> Comparison</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-05.png">
+          <img src="edition/Studio-05.png" width="800" height="1000" alt="Ivory specification sheet for Amalfi Coast v2 with the eight-page preview and labeled color swatches.">
+        </a>
+        <figcaption><span>05</span> Amalfi specs</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-06.png">
+          <img src="edition/Studio-06.png" width="800" height="1000" alt="Visual QA page with five review questions beside a phone-width proof of the cover.">
+        </a>
+        <figcaption><span>06</span> Review</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-07.png">
+          <img src="edition/Studio-07.png" width="800" height="1000" alt="Reconstructed Heidelberg production prompt in five labeled sections.">
+        </a>
+        <figcaption><span>07</span> Heidelberg prompt</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-08.png">
+          <img src="edition/Studio-08.png" width="800" height="1000" alt="Design toolkit grouped into open source, saved project tools, and workspace tools.">
+        </a>
+        <figcaption><span>08</span> Toolkit</figcaption>
+      </figure>
+      <figure>
+        <a href="edition/Studio-09.png">
+          <img src="edition/Studio-09.png" width="800" height="1000" alt="Artwork credits as a two-by-two plate of Lisbon, Granada, Rhine and Amalfi illustrations.">
+        </a>
+        <figcaption><span>09</span> Art credits</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section id="prompts" aria-labelledby="prompts-heading">
+      <h2 id="prompts-heading">Copyable prompts</h2>
+      <p>Replace the brackets with your brief. The same text lives in <a href="prompts/briefs.txt">prompts/briefs.txt</a> and <a href="prompts/field-guide.txt">prompts/field-guide.txt</a>.</p>
+      <article class="prompt">
+        <h3>01 · Choose a reference</h3>
+        <pre id="prompt-01"><code>Open [gallery] and inspect two designs for [topic]. My reader needs to [task]. Tell me what each layout makes easy to understand. Pick one and explain what you’d leave out.</code></pre>
+        <button type="button" data-copy="prompt-01">Copy prompt</button>
+      </article>
+      <article class="prompt">
+        <h3>02 · Test the layout</h3>
+        <pre id="prompt-02"><code>Use the same copy to sketch a timeline and a side-by-side comparison. Tell me which one makes [decision] easier. Keep the facts and the palette fixed.</code></pre>
+        <button type="button" data-copy="prompt-02">Copy prompt</button>
+      </article>
+      <article class="prompt">
+        <h3>03 · Save the revision</h3>
+        <pre id="prompt-03"><code>I approved [element] for [project]. I rejected [element]. Show me the proposed gallery entry with the preview, source links, reusable prompt and status. Flag anything you couldn’t verify.</code></pre>
+        <button type="button" data-copy="prompt-03">Copy prompt</button>
+      </article>
+      <article class="prompt">
+        <h3>Reconstructed Heidelberg prompt</h3>
+        <pre id="prompt-heidelberg"><code>HEIDELBERG  /  RECONSTRUCTED PRODUCTION PROMPT
+
+BRIEF
+Create nine 1600 × 2000 PNGs about how I use my Notion Design Hub with AI agents. Write in first person. Assume readers already know how to connect Notion. Exclude all private content and navigation.
+
+REFERENCES
+Open Social Media designs, the Production Playbook and Art Direction &amp; Visual QA. Inspect the artwork. Use my saved specs exactly. Label new prompts and never invent evidence or approval.
+
+ART DIRECTION
+Use midnight #171F2B, ivory #F1E9DD and champagne #D8B985. Set headlines in Cormorant Garamond. Keep the gold italic accent on the cover. Set body in DM Sans and labels in DM Mono. Use 96 px side margins on the export canvas and fine rules.
+
+SEQUENCE
+Open with three arches from Lisbon, Granada and Rhine. Then show skill routing, three prompts to try, an annotated Lisbon and Rhine comparison, exact Amalfi Coast v2 specs on an ivory page, a phone-size review, the reconstructed prompt, the toolkit and artwork credits.
+
+FINAL PASS
+Explain how to save files, add the preview and prompt to the gallery and link one index record. Render at phone size. Fix clipping and preserve approved details. Export the prompts as plain text too.</code></pre>
+        <button type="button" data-copy="prompt-heidelberg">Copy prompt</button>
+      </article>
+    </section>
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Public skills</h2>
+      <ul class="skills">
+        <li><a href="skills/design-discovery-lab/SKILL.md">Design Discovery Lab</a> compares layouts when concepts feel repetitive.</li>
+        <li><a href="skills/invent-aesthetics/SKILL.md">Invent Aesthetics</a> develops a visual direction from a fixed brief.</li>
+        <li><a href="skills/bre-editorial-studio/SKILL.md">Bre Editorial Studio</a> selects references and checks the final pages.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>Bre Editorial Studio · AI-assisted artwork and production. No license for redistribution is granted here.</p>
+  </footer>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const source = document.getElementById(button.getAttribute('data-copy'));
+        const text = source ? source.innerText : '';
+        try {
+          await navigator.clipboard.writeText(text);
+          button.textContent = 'Copied';
+          setTimeout(() => { button.textContent = 'Copy prompt'; }, 1600);
+        } catch (error) {
+          button.textContent = 'Copy failed';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
